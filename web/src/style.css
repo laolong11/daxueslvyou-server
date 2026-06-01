@@ -1,0 +1,205 @@
+:root {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #20262e;
+  background-color: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.admin-page {
+  background-image: url('./static/index-background.jpg');
+  background-size: cover;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-wrap {
+  min-height: calc(100vh - 40px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 420px;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo,
+.header-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: block;
+}
+
+.login-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.full-btn {
+  width: 100%;
+}
+
+.login-tip {
+  margin-top: 10px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.dashboard-wrap {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.main-tabs {
+  margin-top: 16px;
+}
+
+.main-tabs :deep(.el-tabs__header) {
+  min-width: 110px;
+}
+
+.main-tabs :deep(.el-tabs__nav-wrap) {
+  padding-right: 8px;
+}
+
+.review-tabs {
+  margin-top: 6px;
+}
+
+.overview-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.overview-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.overview-card__value {
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.overview-card__meta {
+  margin: 8px 0 12px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.tool-input {
+  width: 320px;
+}
+
+.publish-form {
+  max-width: 860px;
+  margin-top: 8px;
+}
+
+.notice-create-card {
+  margin-bottom: 12px;
+}
+
+.tool-select {
+  width: 140px;
+}
+
+.pager {
+  margin-top: 14px;
+  justify-content: flex-end;
+}
+
+.remark-input {
+  margin-top: 14px;
+}
+
+.drawer-image-title {
+  margin-top: 14px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.drawer-image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.drawer-image-item {
+  width: 100%;
+  height: 96px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.drawer-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 1100px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-tabs {
+    display: block;
+  }
+
+  .main-tabs :deep(.el-tabs__header) {
+    min-width: auto;
+  }
+
+  .toolbar {
+    flex-wrap: wrap;
+  }
+
+  .drawer-image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
